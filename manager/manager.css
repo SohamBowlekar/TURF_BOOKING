@@ -1,0 +1,100 @@
+﻿body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1f6f3d, #2e8b57);
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background: #0f3d2e;
+    color: white;
+    padding: 25px;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+}
+
+.sidebar ul li a,
+.sidebar ul li {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    display: block;
+    border-radius: 8px;
+}
+
+.sidebar ul li:hover,
+.active {
+    background: #2e8b57;
+}
+
+.main {
+    flex: 1;
+    padding: 40px;
+    background: #f4f6fb;
+    border-radius: 30px 0 0 30px;
+}
+
+.sub {
+    color: gray;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.green {
+    background: #2e8b57;
+    color: white;
+}
+
+.actions {
+    margin-top: 40px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    background: #2e8b57;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #256f46;
+}

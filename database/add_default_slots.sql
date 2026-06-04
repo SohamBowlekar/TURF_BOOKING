@@ -1,0 +1,24 @@
+﻿USE turf_booking;
+
+INSERT IGNORE INTO time_slots (turf_id, start_time, end_time, is_active)
+SELECT t.turf_id, s.start_time, s.end_time, 1
+FROM turfs t
+JOIN (
+    SELECT '06:00:00' start_time, '07:00:00' end_time UNION ALL
+    SELECT '07:00:00', '08:00:00' UNION ALL
+    SELECT '08:00:00', '09:00:00' UNION ALL
+    SELECT '09:00:00', '10:00:00' UNION ALL
+    SELECT '10:00:00', '11:00:00' UNION ALL
+    SELECT '11:00:00', '12:00:00' UNION ALL
+    SELECT '12:00:00', '13:00:00' UNION ALL
+    SELECT '13:00:00', '14:00:00' UNION ALL
+    SELECT '14:00:00', '15:00:00' UNION ALL
+    SELECT '15:00:00', '16:00:00' UNION ALL
+    SELECT '16:00:00', '17:00:00' UNION ALL
+    SELECT '17:00:00', '18:00:00' UNION ALL
+    SELECT '18:00:00', '19:00:00' UNION ALL
+    SELECT '19:00:00', '20:00:00' UNION ALL
+    SELECT '20:00:00', '21:00:00' UNION ALL
+    SELECT '21:00:00', '22:00:00' UNION ALL
+    SELECT '22:00:00', '23:00:00'
+) s;
